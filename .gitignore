@@ -1,0 +1,32 @@
+# Исходные данные, переписки и предсказания
+/data/
+/datasets/
+/predictions/
+/outputs/
+*.csv
+*.tsv
+*.zip
+*.jsonl
+*.parquet
+*.json.gz
+*.csv.gz
+
+# Модели и локальные результаты
+/models/
+/checkpoints/
+/catboost_info/
+/runs/
+/wandb/
+*.pt
+*.pth
+*.safetensors
+*.cbm
+*.joblib
+*.pkl
+
+# Локальное окружение
+.env
+.env.*
+.venv/
+__pycache__/
+.ipynb_checkpoints/
