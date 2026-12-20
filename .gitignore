@@ -23,6 +23,11 @@
 *.cbm
 *.joblib
 *.pkl
+*.npz
+*.npy
+answer.txt
+answer*.csv
+avito_*_results.json
 
 # Локальное окружение
 .env
